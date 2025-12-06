@@ -3,7 +3,10 @@
   "version": "0.0.0",
   "private": true,
   "exports": {
-    "./*": "./src/*.tsx"
+    ".": "./src/index.ts",
+    "./theme/*": "./src/theme/*",
+    "./type/*": "./src/type/*.ts",
+    "./providers/*": "./src/providers/*"
   },
   "scripts": {
     "lint": "eslint . --max-warnings 0",
